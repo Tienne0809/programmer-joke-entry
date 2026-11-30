@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const JOKE =
-  "My reviewer approved the PR in 30 seconds, then left 14 comments on the code I'd deleted.";
+  "The reviewer approved my PR in 30 seconds flat, then left 14 comments — every single one on code I'd already deleted.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", JOKE, "utf8");
